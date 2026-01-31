@@ -1,0 +1,93 @@
+# Список программ для добавления в PATH
+# Формат: одно название программы на строку
+# Комментарии начинаются с #
+
+# Version Control
+git
+svn
+hg
+
+# Programming Languages
+python
+python3
+pip
+pip3
+node
+npm
+npx
+yarn
+pnpm
+java
+javac
+javaw
+dotnet
+msbuild
+go
+cargo
+rustc
+ruby
+perl
+php
+lua
+
+# Databases
+mysql
+mysqldump
+psql
+mongo
+mongod
+redis-cli
+sqlite3
+
+# DevOps Tools
+docker
+docker-compose
+kubectl
+helm
+terraform
+ansible
+ansible-playbook
+vagrant
+
+# Build Tools
+cmake
+make
+ninja
+gradle
+maven
+ant
+
+# Editors & IDEs
+code
+subl
+atom
+notepad++
+
+# Utilities
+7z
+winrar
+curl
+wget
+jq
+ffmpeg
+convert
+magick
+git-bash
+
+# Package Managers
+choco
+scoop
+conda
+composer
+
+# Cloud Tools
+aws
+az
+gcloud
+heroku
+
+# Other Tools
+adb
+fastboot
+flutter
+dart
